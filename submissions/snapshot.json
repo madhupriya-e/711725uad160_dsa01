@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T10:27:15Z",
+  "generated_at": "2026-12-16T10:28:01Z",
   "installation_id": "69b669f9-8cc1-4e2b-8a6b-574a77dc534e",
   "integrity_flags": [],
-  "log_head_hash": "9983f14fe80618bde59bcd581a627eddc9fb28bff06eec3b0cf1da72098cf74c",
-  "log_head_seq": 94,
-  "previous_commit": "d160947a27bb9974c0bad936812e6477609921d9",
-  "previous_snapshot_hash": "db0b0951b9c314863f582bfd507e1d4419d9a0121b7703fcc9dfcc9103a9d42f",
+  "log_head_hash": "387259316d1235cdd645b13a962ae8090620d81d8f977a0cdfb40580c375394a",
+  "log_head_seq": 95,
+  "previous_commit": "5b01d3894c2652379f21fe26cc86036efb5a1d90",
+  "previous_snapshot_hash": "f1a73affd828896eb795da8bad05872fd4fc88c338d2658cc3e23a8ed791ba20",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "239e4c2e-70b2-49f3-8d44-f14aefbc123c",
+  "snapshot_id": "82d003b5-0f1a-4cf3-8f66-6098e1ddbd6c",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -556,9 +556,12 @@
           },
           {
             "activity_id": "m5-power-of-two",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m5-predict-countdown",
@@ -597,7 +600,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 11,
+        "activities_passed": 12,
         "activities_total": 16,
         "best_assessment": null,
         "module_id": "m5-recursion-trees-grids"
@@ -713,7 +716,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 366
+    "xp_total": 372
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
@@ -735,6 +738,7 @@
     "work/m4-binary-search/m4-search-insert.py",
     "work/m5-recursion-trees-grids/m5-flood-fill-bfs.py",
     "work/m5-recursion-trees-grids/m5-flood-fill.py",
-    "work/m5-recursion-trees-grids/m5-max-depth.py"
+    "work/m5-recursion-trees-grids/m5-max-depth.py",
+    "work/m5-recursion-trees-grids/m5-power-of-two.py"
   ]
 }
