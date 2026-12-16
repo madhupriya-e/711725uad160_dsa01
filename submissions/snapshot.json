@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T05:18:25Z",
+  "generated_at": "2026-12-16T05:30:28Z",
   "installation_id": "69b669f9-8cc1-4e2b-8a6b-574a77dc534e",
   "integrity_flags": [],
-  "log_head_hash": "ac6ce6be0c545b49a852dc4d2088309698add5e4151d902b8b2bc767215979d7",
-  "log_head_seq": 6,
-  "previous_commit": "8eefbf2aabc4a0664c0f12904aa2fb523abe1c32",
-  "previous_snapshot_hash": "9f420fad82c864a12f80747aa6818568f7acf7899750193c5b79cef39f8eba38",
+  "log_head_hash": "d5623d5fbdc317d41583d8b0db96d13124413b5ab91b0cb5195b66bb61729e1f",
+  "log_head_seq": 7,
+  "previous_commit": "f8c05492413835d727ae5d75fe22e56505d94424",
+  "previous_snapshot_hash": "37fcc4edfad0b68ba9e4e36423ef85d086dadb58c1c21e54aea0ba9fd52c9bab",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "e27832ca-3897-4d93-b881-15dd4e99c084",
+  "snapshot_id": "fd172d74-8119-481a-b8a2-6d68c8a72b4f",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -62,9 +62,12 @@
           },
           {
             "activity_id": "m1-fix-duplicate",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m1-in-set",
@@ -112,7 +115,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 5,
+        "activities_passed": 6,
         "activities_total": 12,
         "best_assessment": null,
         "module_id": "m1-big-o-hashing"
@@ -566,9 +569,10 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 40
+    "xp_total": 48
   },
   "work_files": [
-    "work/m1-big-o-hashing/m1-contains-duplicate.py"
+    "work/m1-big-o-hashing/m1-contains-duplicate.py",
+    "work/m1-big-o-hashing/m1-fix-duplicate.py"
   ]
 }
